@@ -8,7 +8,7 @@ This is a set of "course" notes for an uncredited course run from the UMass Bios
 
 A preliminary list of topics includes: 
 
-* How to attend a seminar (with: asking friendly and/or challenging quesitons) 
+* [How to attend a seminar](https://github.com/Kenkleinman/howtobeabiostatistician/wiki/Attending-Seminars) (with: asking friendly and/or challenging quesitons) 
 * Data science and (or vs.) statistics
 * LaTeX
 * Professional demeanor
