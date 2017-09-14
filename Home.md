@@ -10,12 +10,12 @@ A preliminary list of topics includes:
 
 * [How to attend a seminar](Attending-Seminars) (with: asking friendly and/or challenging quesitons) 
 * [Data science and (or vs.) statistics](DataScienceandStatistics)
-* LaTeX
-* Professional demeanor
-* Collaborative behavior
-* Literature reviews
-* Career paths
-* Where to look for job openings
+* [LaTeX, RMarkdown, and Pandoc](LaTeX)
+* [Professional demeanor](Professional-Demeanor)
+* [Collaborative behavior](Collaborative-Behavior)
+* [Literature reviews](Lit-reviews)
+* [Career paths](Career-paths)
+* [Where to look for job openings](finding-a-job)
 
 Maybe needed more by more advanced students
 * How to write a biostats paper 
