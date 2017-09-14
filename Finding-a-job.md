@@ -1,0 +1,1 @@
+UW, Florida web sites; ASA, word of mouth, as leads.  Make very sure you follow up with all of your friends and acquaintances who might know about the place.  Don't get stuck in a bad place.
