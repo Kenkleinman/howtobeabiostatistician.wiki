@@ -1,0 +1,1 @@
+What are effective ways of finding out what has been done in an area, when you are just getting started in it?
