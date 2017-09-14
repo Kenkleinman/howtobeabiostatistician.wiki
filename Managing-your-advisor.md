@@ -1,0 +1,1 @@
+Resource: paper Nick sent around, comments/led by younger people.
