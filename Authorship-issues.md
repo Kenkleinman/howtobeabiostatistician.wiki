@@ -1,0 +1,1 @@
+What happens when you disagree about who deserves to be on a paper?  When should you discuss this?
