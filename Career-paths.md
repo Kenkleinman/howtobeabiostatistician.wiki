@@ -1,0 +1,1 @@
+Industry, government, academia (biostats department and med schools?) (and possibly separately consulting).  Great opportunity for a panel discussion.
