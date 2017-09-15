@@ -2,7 +2,7 @@ Welcome to the howtobeabiostatistician wiki!
 
 ***
 
-This is a set of "course" notes for an uncredited course run from the UMass Biostatistics program.  The goal is to help biostatistics doctoral students learn skill they will need to become professionals but which are not taught in courses.
+This is a set of "course" "notes" for an uncredited course run from the UMass Biostatistics program.  The goal is to help biostatistics doctoral students learn skill they will need to become professionals but which are not taught in courses.
 
 ***
 
