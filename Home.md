@@ -28,4 +28,4 @@ Maybe needed more by more advanced students
 * [How to give a seminar](Giving-seminars) (and: responding to unfriendly questions)]
 * [Journals and conferences](Overview-Professional-organs)
 * [Teaching a full-credit course](Teaching)
-* [Responding to peer review}(Responding-to-reviews)
+* [Responding to peer review](Responding-to-reviews)
